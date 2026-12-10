@@ -1,0 +1,28 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0295",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "WS-2026-0295"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pingfederate?repository_url=index.docker.io%2Fpingidentity%2Fpingfederate",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingFederate is not affected by WS-2026-0295. The flaw is in ByteBuf string accessors: readCharSequence/readString do not validate the requested length against readableBytes() (returning stale bytes past the writerIndex), and toString(int, int, Charset) can expose contents of neighbouring pooled buffers - a network-reachable information disclosure. PingFederate performs no direct Netty buffer reads: the accessor path exists only in Netty codec internals, exercised in PF solely by the lettuce Redis client and AWS SDK against operator-configured endpoints, where decoded responses are not attacker-shaped. No customer action is required.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}

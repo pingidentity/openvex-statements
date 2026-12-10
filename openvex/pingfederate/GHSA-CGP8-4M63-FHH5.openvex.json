@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/vex/summaries/GHSA-CGP8-4M63-FHH5",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "PingFederate is not affected by this vulnerability, on two independent grounds. PingFederate 13.1.3 and later ship Commons Net 3.12.0, well above the 3.9.0 fix version, and the only Commons Net class PingFederate uses is SubnetUtils for IP-subnet parsing - the product never performs FTP operations. No customer action is required.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

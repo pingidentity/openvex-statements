@@ -1,0 +1,28 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0291",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "WS-2026-0291"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pingfederate?repository_url=index.docker.io%2Fpingidentity%2Fpingfederate",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingFederate is not affected by WS-2026-0291. The flaw is in Netty's SslClientHelloHandler (used by SniHandler): a zero-length TLS handshake record is treated as 'no SNI', falling back to the default SslContext (bypassing SNI-based context selection such as per-host mTLS), and interleaved empty records are buffered without limit. PingFederate uses no SniHandler and no Netty TLS termination anywhere - TLS on all PF endpoints is handled by the Jetty servlet container and the JDK TLS stack. No customer action is required.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}

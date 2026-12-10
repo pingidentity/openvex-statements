@@ -1,0 +1,28 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0280",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "WS-2026-0280"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pingfederate?repository_url=index.docker.io%2Fpingidentity%2Fpingfederate",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingFederate is not affected by WS-2026-0280. The flaw is in Netty's DNS message decoder, which sizes its working buffer from remaining message bytes rather than the 255-character DNS name limit and permits excessive compression-pointer hops, so a crafted ~64 KiB DNS message drives hundreds of MB of transient allocation on the decoding thread. PingFederate runs no DNS server and decodes no untrusted DNS messages: the netty-codec-dns decoder in PF's tree belongs to the lettuce Redis client's resolver, which parses responses from the operator-configured DNS resolver while resolving the operator-configured Redis endpoint. No customer action is required.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}

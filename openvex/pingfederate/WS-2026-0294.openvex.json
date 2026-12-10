@@ -1,0 +1,28 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0294",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "WS-2026-0294"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pingfederate?repository_url=index.docker.io%2Fpingidentity%2Fpingfederate",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingFederate is not affected by WS-2026-0294. The flaw is out-of-bounds native memory read or write via UnpooledDirectByteBuf/UnpooledHeapByteBuf numeric accessors that skip bounds checks when Unsafe-backed. PingFederate contains no direct Netty usage: the flagged accessor path is exercised only by Netty codec internals, and in PF the only Netty consumers are the lettuce Redis client and AWS SDK talking to operator-configured endpoints, with no scenario in which an attacker controls a ByteBuf index in PF's data flow. No customer action is required.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}

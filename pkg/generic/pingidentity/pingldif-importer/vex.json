@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/pkg/generic/pingidentity/pingldif-importer/vex.json",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "This is a false positive: CVE-2024-39657 concerns a CSRF vulnerability in a wordpress plugin for woocommerce versions up to 2.6.18 which is not relevant to the reported package opentelemetry-exporter-sender-jdk-1.44.1",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -41,7 +41,7 @@
       "status": "not_affected",
       "status_notes": "This is a false positive: CVE-2024-43126 concerns an input sanitization vulnerability in a wordpress plugin for woocommerce versions up to 2.6.14 which is not relevant to the reported package opentelemetry-exporter-sender-jdk-1.44.1",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

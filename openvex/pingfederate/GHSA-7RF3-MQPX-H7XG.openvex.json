@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/vex/summaries/GHSA-7RF3-MQPX-H7XG",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "PingFederate is not affected by any of these Jettison advisories, because Jettison is not shipped with the product. A Jettison artifact appears only as a compile-time (\"provided\") transitive dependency of a legacy Jersey JSON module used by the SDK build; it is never packaged into the PingFederate distribution, and no Jettison classes are present in any shipped jar. Scanner findings against PingFederate for these advisories should be dismissed as artifacts absent from the product. No customer action is required.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

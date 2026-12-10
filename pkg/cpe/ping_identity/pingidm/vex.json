@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/pkg/cpe/ping_identity/pingidm/vex.json",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "In Progress - Appears in Master and Sustaining Branches 7.5 - 8.1",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -41,7 +41,7 @@
       "status": "not_affected",
       "status_notes": "Not exploitable - Exploitation requires Janino on the classpath, which is only a test scope dependency in IDM. Library included in Master, 8.1 and 8.0 branches",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -60,7 +60,7 @@
       "status": "not_affected",
       "status_notes": "In Progress - Blocked waiting for jackson-databind-2.21.5 (unreleased), affects IDM Master, and Sustaining branches 7.5 - 8.1.",
       "justification": "inline_mitigations_already_exist",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -79,7 +79,7 @@
       "status": "not_affected",
       "status_notes": "The org.json package is no longer used in IDM.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -98,7 +98,7 @@
       "status": "not_affected",
       "status_notes": "The org.json package is no longer used in IDM.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -117,7 +117,7 @@
       "status": "not_affected",
       "status_notes": "Not exploitable; the vulnerable s.contexts._.configure function is not used in the forgerock-ui-commons library.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -136,7 +136,7 @@
       "status": "not_affected",
       "status_notes": "False positive; Mend confirmed this Tomcat vulnerability does not affect the tomcat-servlet-api library used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -155,7 +155,7 @@
       "status": "not_affected",
       "status_notes": "False positive; Mend confirmed this Tomcat vulnerability does not affect the tomcat-servlet-api library used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -174,7 +174,7 @@
       "status": "not_affected",
       "status_notes": "False positive; Mend confirmed this Tomcat vulnerability does not affect the tomcat-servlet-api library used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -193,7 +193,7 @@
       "status": "not_affected",
       "status_notes": "False positive; Mend confirmed this Tomcat vulnerability does not affect the tomcat-servlet-api library used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -212,7 +212,7 @@
       "status": "not_affected",
       "status_notes": "False positive; Mend confirmed this Tomcat vulnerability does not affect the tomcat-servlet-api library used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -231,7 +231,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the DefaultServlet is overridden by Jetty with write access disabled.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -250,7 +250,7 @@
       "status": "not_affected",
       "status_notes": "False positive; no custom ServerAuthContext is implemented in IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -269,7 +269,7 @@
       "status": "not_affected",
       "status_notes": "False positive; sample web applications are not loaded from the servlet API library.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -288,7 +288,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the DefaultServlet is overridden by Jetty with write access disabled.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -307,7 +307,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the DefaultServlet is overridden by Jetty with write access disabled.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -326,7 +326,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the JDBC library does not interact with rewrite rules.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -345,7 +345,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the JDBC library does not use CGIServlet.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -364,7 +364,7 @@
       "status": "not_affected",
       "status_notes": "False positive; there are no usages of the vulnerable library or its indirect dependency in the code.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -383,7 +383,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the JDBC library is for database connectivity and does not handle HTTP requests or multipart uploads.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -402,7 +402,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the JULI logging API does not search for or execute external files like icacls.exe.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -421,7 +421,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the JDBC library does not serve or enforce access controls on web resources.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -440,7 +440,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the channelBinding parameter is left at the non-vulnerable default 'prefer'.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -459,7 +459,7 @@
       "status": "not_affected",
       "status_notes": "False positive; this vulnerability only affects Tomcat HTTP request handling, not the logging functionality used in IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -478,7 +478,7 @@
       "status": "not_affected",
       "status_notes": "False positive; this vulnerability only affects Tomcat HTTP/2 request handling and does not impact database access.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -497,7 +497,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use Tomcat APR (Apache Portable Runtime).",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -516,7 +516,7 @@
       "status": "not_affected",
       "status_notes": "False positive; this vulnerability only affects Tomcat HTTP multipart request handling.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -535,7 +535,7 @@
       "status": "not_affected",
       "status_notes": "False positive; this vulnerability only affects Tomcat HTTP/2 request handling.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -554,7 +554,7 @@
       "status": "not_affected",
       "status_notes": "False positive; this vulnerability only affects Tomcat session management (specifically session fixation).",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -573,7 +573,7 @@
       "status": "not_affected",
       "status_notes": "Not reachable; stock IDM configurations do not use Janino evaluators or conditionals, and there is no vector for an attacker to modify the configuration without local file-write access.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -592,7 +592,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the vulnerability affects jakarta.mail, not the javax.mail library used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -611,7 +611,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the vulnerability exists in the Catalina component of Tomcat and does not affect the tomcat-servlet-api library used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -630,7 +630,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the vulnerability exists in the Catalina connector of Tomcat and does not affect the JDBC, JULI, or servlet-api libraries used by IDM.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -649,7 +649,7 @@
       "status": "not_affected",
       "status_notes": "Likely not vulnerable; the library is used indirectly through azure-identity which uses hardcoded/formatted URLs, but it is treated as a true positive to ensure an upgrade.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -668,7 +668,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the vulnerability only affects the quartz-jobs library and not the core Quartz library, and no reasonable exploit vector has been discovered.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -687,7 +687,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the connector uses an embedded commons-io-2.18.0.jar which is not vulnerable, despite what embedded POM files might suggest to scanners.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -706,7 +706,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the GCP and AdobeCM connectors use jjwt 0.13.0, which is not vulnerable.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -725,7 +725,7 @@
       "status": "not_affected",
       "status_notes": "False positive; the Scripted REST Connector uses json-lib:2.4-jenkins-15, which is a version where this issue was already fixed.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -744,7 +744,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM uses webconsole 5.0.10, which is not vulnerable.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -763,7 +763,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use Ruby.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -782,7 +782,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use the JBoss EAP version of javax.xml.transform, and xercesimpl does not implement the vulnerable code.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -801,7 +801,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use the Apache Velocity Engine.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -820,7 +820,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use commons-configuration.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -839,7 +839,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use commons-configuration.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -858,7 +858,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use Ruby.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -877,7 +877,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use Ruby.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -896,7 +896,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use Ruby.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -915,7 +915,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM uses Jetty as an embedded servlet container which is not vulnerable as the default security configuration is not overridden.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -934,7 +934,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use the Spring Framework's @EnableMethodSecurity annotations.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -953,7 +953,7 @@
       "status": "not_affected",
       "status_notes": "False positive; IDM does not use commons-configuration.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -972,7 +972,7 @@
       "status": "not_affected",
       "status_notes": "Potentially vulnerable; IDM uses rhino:1.7.14_2. Default scripts do not use the vulnerable toFixed() method, but custom scripts might.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -991,7 +991,7 @@
       "status": "not_affected",
       "status_notes": "False positive; while IDM uses a vulnerable Bouncy Castle version, the vulnerable PKIXCertPathReviewer is not used; JCA APIs are used instead.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1010,7 +1010,3940 @@
       "status": "not_affected",
       "status_notes": "Not exploitable; the vulnerable userOverridesAsString property is not defined in any IDM configuration object, and any attempt to set it would require administrator or local file access.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-27727"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/mchange-commons-java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Fixed in PingIDM version 8.0.2 via OPENIDM-21870",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-45853"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/minizip"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, see OPENIDM-21888",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2003-1567"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2003-1567, CVE-2004-2320, CVE-2007-3008, and CVE-2010-0386 apply to BEA WebLogic Server and Express, Sun Java System Application Server, Microsoft Internet Information Services (IIS), and Mbedthis AppWeb rather than Jetty Server, and IDM does not use any of these components. Because all four CVEs concern HTTP TRACE (or TRACK in IIS), it remains uncertain whether the finding instead indicates that TRACE is enabled by default in IDM.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2004-2320"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2003-1567, CVE-2004-2320, CVE-2007-3008, and CVE-2010-0386 apply to BEA WebLogic Server and Express, Sun Java System Application Server, Microsoft Internet Information Services (IIS), and Mbedthis AppWeb rather than Jetty Server, and IDM does not use any of these components. Because all four CVEs concern HTTP TRACE (or TRACK in IIS), it remains uncertain whether the finding instead indicates that TRACE is enabled by default in IDM.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2007-3008"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2003-1567, CVE-2004-2320, CVE-2007-3008, and CVE-2010-0386 apply to BEA WebLogic Server and Express, Sun Java System Application Server, Microsoft Internet Information Services (IIS), and Mbedthis AppWeb rather than Jetty Server, and IDM does not use any of these components. Because all four CVEs concern HTTP TRACE (or TRACK in IIS), it remains uncertain whether the finding instead indicates that TRACE is enabled by default in IDM.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2010-0386"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2003-1567, CVE-2004-2320, CVE-2007-3008, and CVE-2010-0386 apply to BEA WebLogic Server and Express, Sun Java System Application Server, Microsoft Internet Information Services (IIS), and Mbedthis AppWeb rather than Jetty Server, and IDM does not use any of these components. Because all four CVEs concern HTTP TRACE (or TRACK in IIS), it remains uncertain whether the finding instead indicates that TRACE is enabled by default in IDM.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-16487"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The IDM admin and end-user UIs use version 4.17.21 and are not affected, but the IDM scripting engine uses version 3.10.1, so exploitability of CVE-2018-16487 depends on whether scripts use _.defaultsDeep(), _.merge(), or _.mergeWith(); IDM's default scripts do not use these functions, so customers must review their custom scripts for such usage. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-3721"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The IDM admin and end-user UIs use version 4.17.21 and are not affected, but the IDM scripting engine uses version 3.10.1, so exploitability of CVE-2018-3721 depends on whether scripts use _.defaultsDeep(), _.merge(), or _.mergeWith(); IDM's default scripts do not use these functions, so customers must review their custom scripts for such usage. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2019-1010266"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The IDM admin and end-user UIs use version 4.17.21 and are not affected, but the IDM scripting engine uses version 3.10.1, so exploitability of CVE-2019-1010266 depends on whether scripts use _.words(), _.camelCase(), _.kebabCase(), _.startCase(), _.capitalize(), or _.deburr(); IDM's default scripts do not use these functions, so customers must review their custom scripts for such usage. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2019-10744"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The IDM admin and end-user UIs use version 4.17.21 and are not affected, but the IDM scripting engine uses version 3.10.1, so exploitability of CVE-2019-10744 depends on whether scripts use _.defaultsDeep(); IDM's default scripts do not use this function, so customers must review their custom scripts for such usage. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2020-28500"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The IDM admin and end-user UIs use version 4.17.21 and are not affected, but the IDM scripting engine uses version 3.10.1, so exploitability of CVE-2020-28500 depends on whether scripts use _.toNumber(), _.trim(), or _.trimEnd(); IDM's default scripts do not use these functions, so customers must review their custom scripts for such usage. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2020-8203"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The IDM admin and end-user UIs use version 4.17.21 and are not affected, but the IDM scripting engine uses version 3.10.1, so exploitability of CVE-2020-8203 depends on whether scripts use _.zipObjectDeep(); IDM's default scripts do not use this function, so customers must review their custom scripts for such usage. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2021-23337"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The IDM admin and end-user UIs use version 4.17.21 and are not affected, but the IDM scripting engine uses version 3.10.1, so exploitability of CVE-2021-23337 depends on whether scripts use _.template(); IDM's default scripts do not use this function, so customers must review their custom scripts for such usage. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-6485"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bootstrap"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2024-6485, the IDM admin UI never sets the data-loading-text attribute on any button plugins.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-6762"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2024-6762 is a false positive because IDM uses Jetty 12.0.25, which is not vulnerable. Fixed in 7.5.2.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-6783"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/vue"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2024-6783 is a very unlikely but possible low-severity XSS issue: an admin could accidentally create a workflow template that unsafely merges an internal object with an untrusted object (from a URL parameter or fragment, user-editable JSON, or similar), and a malicious non-admin user who can add Object.prototype.staticClass or Object.prototype.staticStyle to that object could trigger XSS when it is merged with an internal object in another user's browser. In IDM's native end-user UI, CVE-2024-6783 is not exploitable because no template compilation is performed and object merges present no prototype pollution risk. Fixed in 7.4.4, 7.5.3, 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-10990"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:gem/sanitize"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2025-10990 is a false positive because IDM does not use Ruby.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-11143"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM does not use Jetty for outbound requests (jetty-client), but CVE-2025-11143 could theoretically bypass host-based validation of inbound requests (ForwardedRequestCustomizer), with no clear impact identified. Fixed in 7.4.4, 7.5.3, 8.0.2, 8.1.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-13465"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:P (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-14813"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2025-14813, IDM has differing CVSS-only assessments: potentially exploitable with modified CVSS vector CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/S:N/AU:Y/R:A/RE:M/U:Amber (no numeric score provided), and potentially exploitable with modified CVSS vector CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:U (no numeric score provided). Fixed in 7.4.4, 7.5.3, 8.0.2, 8.1.0, 8.1.1, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-15599"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-1647"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bootstrap"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Source analysis suggests CVE-2025-1647 could theoretically be exploited by a connector admin manipulating connector configurations to perform DOM clobbering and tooltip/popover content or title manipulation, without requiring the full openidm-admin role. This could enable privilege escalation if a full admin views the connector configurations in the admin UI; the proposed severity is low (2.0, CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N).",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-25247"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/webconsole"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2025-25247 is a false positive because PingIDM uses webconsole 5.0.10, which is not vulnerable. Fixed in 7.4.3, 7.5.2.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27221"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.asciidoctor/asciidoctorj"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2025-27221 is a false positive because IDM does not use Ruby.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-48924"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/commons-lang3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2025-48924 is a false positive because IDM and the ICF connectors use commons-lang 3.18.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-62718"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-67030"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.codehaus.plexus/plexus-utils"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The vulnerable org.codehaus.plexus.util.Expand class is never referenced or used in PingIDM, and although the vulnerable component remains at 4.0.2 rather than fixed version 4.0.3 in IDM 8.1.2 and 8.1.3, CVE-2025-67030 is not exploitable because Expand.extractFile() is not used or reachable. Fixed in 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-7962"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/javax-mail"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2025-7962, javax.mail:1.6.2 remains a transitive dependency of org.forgerock.commons:json-resource-http but is unused in IDM except in sendgrid.js; the CVE affects versions below 1.6.8, including javax.mail 1.6.2 and earlier, because javax.mail was effectively renamed jakarta.mail from 1.6.3 onward. IDM may remain vulnerable because sendgrid.js still uses the javax.mail namespace and would use either vulnerable javax.mail:1.6.2 or jakarta.mail-1.6.7, but it is uncertain whether the /openidm/external/email API could reach the vulnerable library or function through emailFilter.handleAdminTemplate() -> sendgrid.sendAdminEmail() and permit SMTP injection. Fixed in 7.4.4, 7.5.3, 8.0.2, 8.1.0, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-8916"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2025-8916 is a false positive because, although IDM uses a vulnerable Bouncy Castle version, it never uses PKIXCertPathReviewer and instead uses JCA APIs for certificate processing. Fixed in 7.5.3, 8.1.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-0540"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-0636"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-0636, IDM has differing CVSS-only assessments: potentially exploitable with modified CVSS vector CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/S:N/AU:Y/R:A/RE:M/U:Amber (no numeric score provided), and potentially exploitable with modified CVSS vector CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:U (no numeric score provided). Fixed in 7.4.4, 7.5.3, 8.0.2, 8.1.0, 8.1.1, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-10050"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-10050, IDM does not use jetty-client, and DigestAuthenticator is not used anywhere in IDM's auth-filter module. Fixed in 7.5.4, 8.0.3, 8.1.2, 8.1.3.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-10051"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM never uses HTTP trailers, so CVE-2026-10051 presents no risk of sensitive-data leakage. Fixed in 7.5.4, 8.0.3, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101898"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101900"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101901"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101902"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101903"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101904"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101905"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101906"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101907"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101908"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-101909"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Most of the reported CVEs require Node and/or a prototype pollution sink, neither of which applies to IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102554"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/guava"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Exploitation of CVE-2026-102554 requires admin and/or repository access, with a score of 2.1 (CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N). Fixed in 7.5.4, 7.5.5, 8.0.3, 8.0.4, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-104721"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/ch.qos.logback/logback-classic"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.3 - CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L. Fixed in 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107314"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-107314, IDM does not override the requireAuth property. Fixed in 7.5.4, 7.5.5, 8.0.3, 8.0.4, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107315"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-107315, IDM does not use ByteStreamWriter, CopyIn.writeToCopy, PGCopyOutputStream.write, LargeObject.write, or Blob.setBytes. Fixed in 7.5.4, 7.5.5, 8.0.3, 8.0.4, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109345"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109618"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-109618 and CVE-2026-109619, PingIDM, ICF, and their respective Docker images neither use nor bundle PHP.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109619"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-109618 and CVE-2026-109619, PingIDM, ICF, and their respective Docker images neither use nor bundle PHP.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110257"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110258"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110259"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110260"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110261"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110262"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm-commons"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-110262, IDM never uses AdviceAdapter. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110263"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110270"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm-commons"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-110270, IDM uses JSRInlinerAdapter only on trusted bundles. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110591"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm-analysis"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-110591, IDM never uses Analyzer/BasicVerifier and does not process attacker-controlled .class files. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110879"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The vulnerable jackson-databind version is present in IDM 8.1.1 and 8.1.2, but CVE-2026-110879 is not exploitable in any IDM version because PolymorphicTypeValidator is not used. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-111755"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/follow-redirects"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-111755 affects only Node.js. Fixed in 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-112366"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/picomatch"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-112366, IDM uses picomatch only at build time. Fixed in 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-113654"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:gem/sanitize"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Exploitation requires non-default configuration options, whereas IDM uses the defaults. Fixed in 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-113661"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:gem/sanitize"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Exploitation requires non-default configuration options, whereas IDM uses the defaults. Fixed in 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-114820"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/emudhra-emsign-root-certificates"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.6 - CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118259"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/opentelemetry-api"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The issue was reproduced on a vanilla IDM deployment with trace logging enabled (6.3; CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N). Fixed in 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119078"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/commons-codec"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "This is a documentation issue rather than a vulnerability because neither IDM nor its dependencies call Blake3.doFinalize(). Fixed in 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12143"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/form-data"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The form-data package is a transitive dependency of axios, but browser use substitutes the native FormData API for the Node.js package, so the vulnerable package is never included in IDM. Fixed in 7.5.3.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12185"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-12185 and CVE-2026-59651, IDM uses only BCFKS, not BKS or UBER. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12802"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM uses no CMS functionality. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12803"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-58061 and CVE-2026-12803, IDM contains no references to CCM. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12816"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM contains no references to IES. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12860"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM signs through JcaContentSignerBuilder/JCA rather than BC's low-level RSADigestSigner. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-129482"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/okhttp-jvm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM does not use cert host pinning. Fixed in 8.0.4.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134841"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134842"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134843"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134844"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134845"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134846"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134847"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-134848"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Only CVE-2026-134845 among the eight reported IDM CVEs is exploitable (7.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N). Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-13505"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-13505 is theoretically exploitable when IDM uses the BC FIPS libraries with BouncyCastleFipsProvider configured in java.security, although IDM does not bundle those libraries. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-13506"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-58063, CVE-2026-14682, and CVE-2026-13506 require write access to the IDM keystore for exploitation. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-13586"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM loads keystores only from admin-managed configurations. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-139876"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The issue is Node.js-only, and browsers use the xhr adapter before fetch. Fixed in 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-14682"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-58063, CVE-2026-14682, and CVE-2026-13506 require write access to the IDM keystore for exploitation. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-15055"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM performs no PKCS#8 operations using BC. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-17495"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/moment"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The vulnerability affects only npm/server environments, and the moment input is not user-controllable (0.0). Fixed in 7.5.4.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-17507"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcmail-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-17507 is not exploitable because bcmail-jdk18on-1.74.jar contains only SMIME classes (org.bouncycastle.mail.smime) and does not ship the vulnerable MLS package org.bouncycastle.mls. Fixed in 8.1.2.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-17508"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-17508 is not exploitable because IDM uses no BC PBE API; its only encrypted-PKCS#8 handling is commons PemPropertyFormat through JDK JCE rather than BC, and the input is admin configuration, with the KDF cost controllable only by an IDM administrator and validated. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18036"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-18036 is not exploitable because neither IDM nor commons uses KEM or PQC, including NTRU. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18040"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-18040 is not exploitable because IDM does not use KEM or PQC, including HQC. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18659"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM never uses http-method-omission. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18660"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM never uses ConnectHandler's whitelist/blacklist, TryPathsHandler, or TryFilesFilter. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19032"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM neither deserializes JSON objects with a property of type java.nio.file.Path nor loads additional FileSystemProvider classes. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19203"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Exploitation in IDM requires passive user interaction (6.0; CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N). Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19204"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-19204 was reproduced only with valid RCS credentials (5.9; CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N). Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19864"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM never uses Jetty authentication. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19880"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/ch.qos.logback/logback-classic"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-19880, IDM uses neither the vulnerable SiftingAppender nor untrusted MDC values, and logback-classic is used only by openidm-performance, not openidm-zip. Fixed in 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-2332"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 7.4.4, 7.5.3, 8.0.2.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-25639"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-29063"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/immutable"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-2950"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:P (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33671"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/picomatch"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33672"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/picomatch"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33937"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/handlebars"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-33937 is a true positive because IDM uses the vulnerable Handlebars library, but exploitation requires the JavaScript scripting engine to call Handlebars.compile() with a malicious payload and provides no privilege escalation for an admin who can already write and execute arbitrary scripts. It is loaded and exploitable in Rhino but very unlikely to be exploitable in production IDM because exploitation requires a script to pass an attacker-controlled object, rather than a string, to Handlebars.compile(); the only other identified attack path is specific to AIC deployments, so Ebay is essentially unaffected. Fixed in 7.5.3, 7.5.4, 8.0.2, 8.0.3, 8.1.1, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39865"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40175"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40895"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/follow-redirects"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41240"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41305"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/postcss"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42044"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42198"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.postgresql/postgresql"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:A/AC:H/AT:P/PR:H/UI:P/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H (no numeric score provided). Fixed in 7.4.4, 7.5.3, 8.0.2, 8.1.1, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42264"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44486"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44487"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44488"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44490"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44492"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44494"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44495"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44496"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44990"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:gem/sanitize"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N (no numeric score provided). Fixed in 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45292"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/opentelemetry-api"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM uses W3CTraceContextPropagator as its only context propagator, and that propagator is not vulnerable. Fixed in 8.0.2, 8.1.1, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45623"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/postcss"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "This is exploitable only when postcss runs in Node.js, not in a browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45674"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The vulnerable library is present only as a dependency of openidm-performance, which is not shipped with IDM. Fixed in 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47691"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The vulnerable library is present only as a dependency of openidm-performance, which is not shipped with IDM. Fixed in 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-4800"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/lodash"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:P (no numeric score provided). Fixed in 7.4.4, 7.5.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49458"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49459"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49978"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54399"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/httpcore5"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "httpcore5 is introduced into IDM through opendj-server, which is never used to handle HTTP requests. Fixed in 7.5.4, 8.1.2, 8.1.3.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54512"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM 8.0.1 is unaffected by CVE-2026-54512 and CVE-2026-54513 because it does not use PolymorphicTypeValidator or BasicPolymorphicTypeValidator. Fixed in 7.5.3, 8.0.2, 8.1.1, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54513"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM 8.0.1 is unaffected by CVE-2026-54512 and CVE-2026-54513 because it does not use PolymorphicTypeValidator or BasicPolymorphicTypeValidator. Fixed in 7.5.3, 8.0.2, 8.1.1, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-55153"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/mchange-commons-java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-55153 is not exploitable in IDM because exploitation requires admin privileges that already permit scripting, so it provides no privilege escalation, and supported IDM versions 7.5.3, 8.0.2, and 8.1.1 do not use mchange-commons-java.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-55760"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/handlebars"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-55760 is not exploitable in IDM because it uses Handlebars.compileInline only on raw template strings and does not use any template loaders. Fixed in 7.5.3, 8.0.2, 8.1.1, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5588"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/U:Amber (no numeric score provided). Fixed in 7.4.4, 7.5.3, 8.0.2, 8.1.0, 8.1.1, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5598"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For IDM, CVE-2026-5598 is potentially exploitable, with differing modified CVSS vectors of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P/S:N/AU:Y/R:A/RE:M/U:Amber and CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:U (no numeric score provided). Fixed in 7.4.4, 7.5.3, 8.0.2, 8.1.0, 8.1.1, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58059"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-58059 is not exploitable in IDM because X500NameBuilder is used only with trusted, locally configured RDN values, not attacker-controlled strings. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58060"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-58060 is not exploitable in IDM because there are no references to HSS/LMS. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58061"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-58061 and CVE-2026-12803, IDM contains no references to CCM. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58062"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-58062 is not exploitable in IDM because it only generates self-signed certificates and does not validate certificate chains or OCSP via BC. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58063"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-58063 is not exploitable in IDM because no BCFKS functionality is used; another assessment notes that exploitation requires write access to the IDM keystore. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59638"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bctls-fips"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59638 is not exploitable in IDM because the vulnerable bctls-fips library is not included.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59639"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM uses no CMS functionality. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59641"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcmail-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59641 is not exploitable in IDM because the vulnerable SignedMailValidator is never used. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59642"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM uses no CMS functionality. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59645"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcutil-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59645 is not exploitable in IDM because it performs no OER parsing. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59647"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59647 is not exploitable in IDM because no CMP/CRMF functionality is used. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59648"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59648 is not exploitable in IDM because bcpg is not on the classpath and OpenPGP is never used. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59650"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59650 is not exploitable in IDM because there are no references to any DH functionality. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59651"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-12185 and CVE-2026-59651, IDM uses only BCFKS, not BKS or UBER. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59652"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59652 is not exploitable in IDM because there are no references to LDAPStoreHelper, and it is also not exploitable in previous IDM versions. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59879"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/immutable"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 4.6 - CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59880"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/immutable"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 4.6 - CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-63670"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:gem/sanitize"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 4.8 - CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65898"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65899"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65900"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65901"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65902"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65903"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65911"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65912"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65913"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65914"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-66010"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/dompurify"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The reported Swagger UI and DOMPurify CVEs are not exploitable in IDM's legacy admin UI because the API explorer (Swagger UI) renders only static content that attackers cannot control.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67213"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/nanoid"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-67213 is not exploitable in the IDM Enduser UI because it never uses the vulnerable nanoid(), customAlphabet(), or customRandom() functions. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67214"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/nanoid"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-67214 is not exploitable in the IDM Enduser UI because it never uses the vulnerable nanoid(), customAlphabet(), or customRandom() functions. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67312"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67313"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67314"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67315"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67316"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67317"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67318"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67319"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67320"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-67321"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/axios"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The axios CVEs (CVE-2026-67312 through CVE-2026-67321) are not exploitable in the IDM Enduser UI because they require axios in a node server, whereas the UI uses axios only in the browser. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-6790"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-6790 is not exploitable in IDM because it configures Jetty for HTTP/1.1 only, whereas the CVE affects only HTTP/2 and HTTP/3. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68494"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For bundle/jackson-core-2.15.2.jar, CVE-2026-68494 is not exploitable in IDM because Jackson's non-blocking/async parser is never used; the only constant-pool hit is in Liquibase's shaded Jackson within openidm-workflow-activiti, where the declared method has zero callers. Fixed in 8.1.1, 8.1.2.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-69153"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/postcss"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-69153 is not exploitable in IDM because PostCSS is used only at build time by Vue. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71885"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcmail-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71885 is not exploitable in IDM because the vulnerable org.bouncycastle.mls package is not shipped: there is no bcmls JAR in the distribution, and bcmail-jdk18on-1.74.jar contains only 63 SMIME classes in org.bouncycastle.mail.smime. Fixed in 8.1.2.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71888"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71888 is not exploitable in IDM: although CMS classes ship in bcpkix, there are no application references to org.bouncycastle.cms across all 384 JARs and nothing parses CMS messages. Fixed in 7.5.4, 7.5.5, 8.0.3, 8.0.4, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71889"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71889 is not exploitable in IDM because PKIXCertPathReviewer is never imported and certificate-path validation uses the JDK's CertPathValidator. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71890"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcmail-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71890 is not exploitable in IDM because the vulnerable org.bouncycastle.mls package is not shipped and bcmail-jdk18on-1.74.jar contains only SMIME classes in org.bouncycastle.mail.smime. Fixed in 8.1.2.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71891"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71891 is not exploitable in IDM, the successfactors-connector, or the workday-connector because BLS is never used. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71892"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71888 and CVE-2026-71892 are not exploitable in IDM because CMS is never used. Fixed in 7.5.4, 7.5.5, 8.0.3, 8.0.4, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-76182"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM never uses ConnectHandler's whitelist/blacklist, TryPathsHandler, or TryFilesFilter. Fixed in 7.5.5, 8.0.4, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-76183"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.apache.tomcat/tomcat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-76183 affects tomcat-websocket and CVE-2026-86248 affects tomcat-util, neither of which is used by IDM or ICF, so they are not exploitable there.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-8384"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.eclipse.jetty/jetty-server"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-8384 is not exploitable in IDM because it does not use Jetty's URIUtil for any security or authorization decisions. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84371"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:gem/sanitize"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 4.8 - CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84939"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/freemarker"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-84939 is not exploitable in IDM because FreeMarker is used only by the DJ CLI, where it is introduced by opendj-server, and is never used in IDM. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-85515"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcmail-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-85515 is not exploitable in IDM because no bcpg JAR is shipped and no OpenPGP packages appear in any shipped JAR. Fixed in 8.1.2.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-8763"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-8763 is not exploitable in IDM because it only generates self-signed certificates and does not validate certificate chains or OCSP via BC. Fixed in 7.5.4, 8.0.3, 8.1.2, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89407"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-89407 is not exploitable in IDM, RCS, or the affected connectors because every request body is deserialized untyped via readValueAs(Object.class). Fixed in 7.5.4, 8.0.3, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89425"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-89425 is not exploitable in IDM because its only parser path in bundle/jackson-core-2.15.2.jar is blocking createParser(InputStream), which uses UTF8StreamJsonParser, and no DataInput parsing occurs. Fixed in 7.5.4, 8.0.3, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91197"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/flowable-engine"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Exploitation of CVE-2026-91197 in IDM requires administrator privileges because only admins can add or modify BPMN files. Fixed in 7.5.4, 7.5.5, 8.0.3, 8.0.4, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91776"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Exploitation of CVE-2026-91776 in IDM requires administrator control because all sources of type IDs are admin-controllable only. Fixed in 7.5.4, 8.0.3, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91777"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-91777 is not exploitable in IDM because no @JsonIdentityInfo POJOs are used. Fixed in 7.5.4, 8.0.3, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93687"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/braces"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-93687 is not exploitable in IDM because braces is used only at build time, not at runtime. Fixed in 7.5.4.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93690"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/uri-js"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-103387, CVE-2026-93690, and CVE-2026-93751, the affected dependency is referenced only by ajv, which is used only at build time. Fixed in 7.5.4, 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93749"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/source-map-js"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-93749 is not exploitable in IDM because the dependency is used by sass, which never uses SourceMapConsumer or SourceMapGenerator, and by PostCSS through sanitize-html, where the PostCSS options always set map: false. Fixed in 7.5.4, 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-93751"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/uri-js"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-103387, CVE-2026-93690, and CVE-2026-93751, the affected dependency is referenced only by ajv, which is used only at build time. Fixed in 7.5.4, 7.5.5.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97873"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingidm::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-97873 is a false positive in IDM because version 1.86 is the fixed version. The PBES1/PKCS#12 KDF issue is also not exploitable because there is no direct BC PBE API use or BC PEM decryptor, and CertUtil.fromPem() has zero callers (dead code). Fixed in 7.5.4, 7.5.5, 8.0.3, 8.0.4, 8.1.2, 8.1.3, 9.0.0.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

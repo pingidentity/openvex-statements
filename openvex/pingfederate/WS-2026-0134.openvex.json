@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0134",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "WS-2026-0134 is the SCA vendor's advisory identifier for a jackson-dataformat-yaml issue that does not yet have a published CVE. PingFederate carries this library only as a transitive dependency, and code review found no PingFederate code path that parses attacker-supplied YAML at runtime. On that basis we assess PingFederate as not vulnerable to this advisory. The library will be updated in a regular dependency refresh.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

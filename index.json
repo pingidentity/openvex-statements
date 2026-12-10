@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-06T16:13:49Z",
+  "updated_at": "2026-12-09T16:29:06Z",
   "packages": [
     {
       "id": "cpe:2.3:a:ping_identity:csd::::::::",
@@ -72,6 +72,11 @@
       "format": "openvex"
     },
     {
+      "id": "pkg:generic/pingidentity/openicf",
+      "location": "pkg/generic/pingidentity/openicf/vex.json",
+      "format": "openvex"
+    },
+    {
       "id": "pkg:generic/pingidentity/p1as",
       "location": "pkg/generic/pingidentity/p1as/vex.json",
       "format": "openvex"
@@ -79,6 +84,11 @@
     {
       "id": "pkg:generic/pingidentity/pf-pingone-risk-management-adapter",
       "location": "pkg/generic/pingidentity/pf-pingone-risk-management-adapter/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:generic/pingidentity/pingamster",
+      "location": "pkg/generic/pingidentity/pingamster/vex.json",
       "format": "openvex"
     },
     {
@@ -144,6 +154,16 @@
     {
       "id": "pkg:generic/pingidentity/pingtoolkit",
       "location": "pkg/generic/pingidentity/pingtoolkit/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:generic/pingidentity/platformui",
+      "location": "pkg/generic/pingidentity/platformui/vex.json",
+      "format": "openvex"
+    },
+    {
+      "id": "pkg:generic/pingidentity/secretserver",
+      "location": "pkg/generic/pingidentity/secretserver/vex.json",
       "format": "openvex"
     },
     {

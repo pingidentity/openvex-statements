@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/pkg/cpe/ping_identity/pingig/vex.json",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "This is a false positive: CVE-2024-39657 concerns a CSRF vulnerability in a wordpress plugin for woocommerce versions up to 2.6.18 which is not relevant to the reported package opentelemetry-exporter-sender-jdk-1.44.1",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -41,7 +41,7 @@
       "status": "not_affected",
       "status_notes": "This is a false positive: CVE-2024-43126 concerns an input sanitization vulnerability in a wordpress plugin for woocommerce versions up to 2.6.14 which is not relevant to the reported package opentelemetry-exporter-sender-jdk-1.44.1",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -60,7 +60,7 @@
       "status": "not_affected",
       "status_notes": "CVE-2025-58056 is a request smuggling attack that exploits a flaw that has long been present in the netty application framework. The probability of attack is probably high as it is a published exploit that is relatively easy to attempt. However the impact to the integrity of the PingGateway application is low, and given that it has been present for some time it can be assumed that if it was truly exploitable then we would have already seen such attacks",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -79,7 +79,7 @@
       "status": "not_affected",
       "status_notes": "This is a Red Hat OS component which is not exploitable through the PingGateway product. No patch is expected from Red Hat because it is not regarded as a vulnerability : 'This is the documented and expected behaviour of tar.'",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -98,7 +98,7 @@
       "status": "not_affected",
       "status_notes": "This impacts PingGateway UI and is fixed in versions 2026.3, 2025.11.3 and 2024.11.3",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -117,7 +117,7 @@
       "status": "not_affected",
       "status_notes": "This impacts PingGateway UI and is fixed in versions 2026.3, 2025.11.3 and 2024.11.3",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -136,7 +136,7 @@
       "status": "not_affected",
       "status_notes": "This impacts PingGateway Standalone and will be fixed in versions 2026.6, 2025.11.3 and 2024.11.3",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -155,7 +155,7 @@
       "status": "not_affected",
       "status_notes": "The vulnerability is restricted to StaticHandler which is not used by the current supported version of PingGateway Standalone during runtime. The use of StaticHandler applies only to the PingGateway sample application which has been included for demonstration / documentation purposes only",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -174,7 +174,7 @@
       "status": "not_affected",
       "status_notes": "Fixed in version 2026.3 and future releases 2025.11.2 and 2024.11.2",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -193,7 +193,7 @@
       "status": "not_affected",
       "status_notes": "Fixed in version 2026.3 and future releases 2025.11.2 and 2024.11.2",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -212,7 +212,7 @@
       "status": "not_affected",
       "status_notes": "Fixed in version 2026.3 and future releases 2025.11.2 and 2024.11.2",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -231,7 +231,7 @@
       "status": "not_affected",
       "status_notes": "Fixed in versions 2026.3 and 2025.11.1",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -250,7 +250,691 @@
       "status": "not_affected",
       "status_notes": "Neither PingGateway nor PingGateway Studio are vulnerable. Studio is a web application that although built using Node.js it is not served by Node.js during runtime, and therefore Studio is not vulnerable to CVE-2026-111497. Studio should be used in a development environment only, and is disabled in any production environment. It is expected that this development environment will be secure and not publicly accessible.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-114938"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/java-jdk"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Java4Shell , product images rebuilt to be not explotable, subject of KB article https://support.pingidentity.com/s/article/CVE-2026-114938-Java4shell",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-75595"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Fixed in versions 2026.9, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2011-3389"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/tls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, Medium vulnerability fixed long ago",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102554"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/guava@33.4"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability guava library updated in PingGateway versions 2026.11, 2024.11.3 and 2025.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59171"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/json-java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability JSON-java library updated in PingGateway versions 2026.11, 2024.11.4 and 2025.11.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109618"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingGateway is not vulnerable to php2shell, the affected component (the PHP runtime) is not present in any shipped runtime path for this product",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109619"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingGateway is not vulnerable to php2shell, the affected component (the PHP runtime) is not present in any shipped runtime path for this product",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-6395"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/tls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in the base OS and not the PingGateway product. Fixed in latest forgeops images",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-32988"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/tls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in the base OS and not the PingGateway product. Fixed in latest forgeops images",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-32989"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/tls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in the base OS and not the PingGateway product. Fixed in latest forgeops images",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-32990"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/tls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in the base OS and not the PingGateway product. Fixed in latest forgeops images",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-6020"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/linux-pam"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in the base OS and not the PingGateway product. Fixed in latest forgeops images",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-4598"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/systemd-coredump"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in the base OS and not the PingGateway product. Fixed in latest forgeops images",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-6860"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/tls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in the base OS and not the PingGateway product. Fixed in latest forgeops images",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45673"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.9, 2025.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45674"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.9, 2025.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47691"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.9, 2025.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68494"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110879"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.11 (release December 2026) and versions 2024.11.4 and 2025.11.4 (release Q1 2027)",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118259"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/opentelemetry-api@1.62.0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability opentelemetry-api library updated in PingGateway versions 2026.11 (release December 2026) and versions 2024.11.4 and 2025.11.4 (release Q1 2027)",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19032"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.9, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-83557"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.9, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89425"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-core library updated in PingGateway versions 2026.11, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89407"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-core library updated in PingGateway versions 2026.11, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91776"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.11, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91777"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.11, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68497"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.9, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-77310"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingGateway versions 2026.11, 2025.11.3 and 2024.11.3",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-92877"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/jaxb-core@2.3.0.1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Not exploitable as it relies on attacker generated XML being parsed, whereas in IG the XML is IG hosted config. SAML assertions are SAML2 SAX-parsed, not JAXB.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41907"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/uuid"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Not exploitable in PingGateway, not vulnerable to the uuid issue on the runtime. Updated version of uuid provided in PingGateway version 2026.11 onwards as precaution",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2017-15095"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, jackson-core library updated to version 2.21.7 in PingGateway versions 2026.3, 2025.11.3, 2024.11.3",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2017-17485"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, jackson-core library updated to version 2.21.7 in PingGateway versions 2026.3, 2025.11.3, 2024.11.3",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2017-7525"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, jackson-core library updated to version 2.21.7 in PingGateway versions 2026.3, 2025.11.3, 2024.11.3",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-1000873"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, jackson-core library updated to version 2.21.7 in PingGateway versions 2026.3, 2025.11.3, 2024.11.3",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-11307"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, jackson-core library updated to version 2.21.7 in PingGateway versions 2026.3, 2025.11.3, 2024.11.3",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2018-12022"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingig::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "False positive, jackson-core library updated to version 2.21.7 in PingGateway versions 2026.3, 2025.11.3, 2024.11.3",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

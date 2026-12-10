@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/pkg/cpe/ping_identity/pingds/vex.json",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -20,9 +20,9 @@
         }
       ],
       "status": "not_affected",
-      "status_notes": "See internal security assessment for CVE-2024-39657.",
-      "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "status_notes": "This is a false positive: CVE-2024-39657 concerns a CSRF vulnerability in a wordpress plugin for woocommerce versions up to 2.6.18 which is not relevant to the reported package opentelemetry-exporter-sender-jdk-1.44.1",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -39,9 +39,9 @@
         }
       ],
       "status": "not_affected",
-      "status_notes": "See internal security assessment for CVE-2024-43126.",
-      "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "status_notes": "This is a false positive: CVE-2024-43126 concerns an input sanitization vulnerability in a wordpress plugin for woocommerce versions up to 2.6.14 which is not relevant to the reported package opentelemetry-exporter-sender-jdk-1.44.1",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -58,9 +58,9 @@
         }
       ],
       "status": "not_affected",
-      "status_notes": "Fixes applied to PingDS versions 8.1.2, 8.0.4, 7.5.4",
+      "status_notes": "Third party software vulnerability httpcore5 library updated in PingDS versions 8.1.2, 8.0.4 and 7.5.4",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -79,7 +79,7 @@
       "status": "not_affected",
       "status_notes": "@JsonIgnoreProperties is not used in PingDS codebase, nor is ACCEPT_CASE_INSENSITIVE_PROPERTIES. Therefore, this minor CVE is unexploitable",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -96,9 +96,9 @@
         }
       ],
       "status": "not_affected",
-      "status_notes": "See internal security assessment for CVE-2026-59889.",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS versions 8.1.2, 8.0.4 and 7.5.4",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -115,9 +115,1795 @@
         }
       ],
       "status": "not_affected",
-      "status_notes": "Bug is fixed in Jackson-core 2.21.4 PingDS 7.5.4 and 8.0.3 ship with Jackson-Core 2.21.5, PingDS 8.1.2 ships with 2.21.6",
+      "status_notes": "Also known as GHSA-72hv-8253-57qq, fixed in Jackson-core 2.21.4 PingDS 7.5.4 and 8.0.3 ship with Jackson-Core 2.21.5, PingDS 8.1.2 ships with 2.21.6",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-114938"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/java-jdk"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Java4Shell , product images rebuilt to be not explotable, subject of KB article https://support.pingidentity.com/s/article/CVE-2026-114938-Java4shell",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59171"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/json-java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingDS does not use nor ships JSON-java, this is a false positive.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89407"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-core library updated in PingDS version 8.0.5",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110879"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS version 8.1.3 and above",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-111497"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/nodejs"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingDS is not vulnerable because it does not use the brotli library, nor relies on Node.js. CVE-2026-111497 is flaw in Google Brotli versions 1.0.3 through 1.2.0 on all platforms, and notably affects Node.js 26.x, 24.x, and 22.x",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109618"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingDS is not vulnerable to php2shell, the affected component (the PHP runtime) is not present in any shipped runtime path for this product",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109619"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingDS is not vulnerable to php2shell, the affected component (the PHP runtime) is not present in any shipped runtime path for this product",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58016"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glib2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54512"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54513"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45447"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/openssl"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in openssl library in base OS, use latest ForgeOps image",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-9230"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/openssl"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Vulnerability in openssl library in base OS, use latest ForgeOps image",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45186"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42009"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42010"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33846"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33845"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-39979"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/jquery-ui"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-40164"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/jquery-ui"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-4878"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libcap"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-27135"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/nghttp2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-4424"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libarchive"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-21210"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-32990"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-23337"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/jquery-ui"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-5372"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libssh"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-12243"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-3596"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/krb5"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-27363"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/freetype"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-45490"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-52533"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glib2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-21235"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-32415"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-32988"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-4802"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glibc"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-45492"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-24528"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/krb5"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-8176"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-5318"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libssh"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-24928"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-34397"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glib2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-8058"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glibc"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2019-12900"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-6965"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/sqlite"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-21217"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-45491"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2019-17543"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.lz4/lz4-java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-48060"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/jquery-ui"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-49796"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-12798"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/ch.qos.logback/logback-classic"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-5914"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libarchive"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-0395"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glibc"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-3576"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/krb5"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-56171"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-21208"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/java"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-6021"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-32414"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2022-49043"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-49794"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-50602"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-4373"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glib2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2020-11023"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gcc"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-7425"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libxml2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-12133"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libtasn1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-25646"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libpng"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-69419"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/openssl"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-1225"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/ch.qos.logback/logback-classic"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-68973"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnupg2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-14104"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/util-linux"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-6176"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/brotli"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2022-23990"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-66293"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libpng"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-65018"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libpng"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-13601"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/glib2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-64720"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/libpng"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-28757"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-11226"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/ch.qos.logback/logback-classic"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-59375"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/expat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-9086"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/curl"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-6395"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/gnutls"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "TBD, response is in progress",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68497"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68498"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-core library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89425"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-core library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91776"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91777"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102554"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/guava@32.1.1-jre"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability fixed in PingDS version 8.1.3 and 7.5.5",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-83557"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118259"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/opentelemetry-api@1.62.0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability opentelemetry-api library updated in PingDS version 8.1.3 and 8.0.5",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19032"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-77310"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Third party software vulnerability jackson-databind library updated in PingDS version 8.1.2 and 7.5.4",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128364"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/pingds"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Subject of security advisory SECADV202606, refer to SECADV202606 FAQ",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-124278"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/pingds"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Subject of security advisory SECADV202606, refer to SECADV202606 FAQ",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-124276"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/pingds"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Subject of security advisory SECADV202606, refer to SECADV202606 FAQ",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-121813"
+      },
+      "products": [
+        {
+          "@id": "cpe:2.3:a:ping_identity:pingds::::::::",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/pingds"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Subject of security advisory SECADV202606, refer to SECADV202606 FAQ",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0284",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "WS-2026-0284"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pingfederate?repository_url=index.docker.io%2Fpingidentity%2Fpingfederate",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingFederate is not affected by WS-2026-0284. The flaw lets a TLS session established on a Netty OpenSSL SSL context with ClientAuth.NONE be resumed against a context with ClientAuth.REQUIRE without presenting a client certificate, bypassing mutual TLS - it requires an application to operate multiple Netty OpenSSL SSL contexts with differing client-authentication modes. PingFederate terminates no TLS in Netty: all client-facing and admin-facing TLS is handled by the Jetty servlet container and the JDK TLS stack, and PF contains no direct Netty usage (Netty arrives only via the lettuce Redis client and AWS SDK, whose channels face operator-configured endpoints). No customer action is required.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}
