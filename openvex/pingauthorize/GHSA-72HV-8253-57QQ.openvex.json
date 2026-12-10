@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/vex/summaries/GHSA-72HV-8253-57QQ",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "PingAuthorize does not utilise the vulnerable \"NonBlockingUtf8JsonParserBase\" class, hence it is not vulnerable. However, the Jackson library will be upgraded in version 11.1 (June 2026) of the product to prevent the issue from appearing in future scans.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

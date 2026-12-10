@@ -1,0 +1,2745 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/pkg/generic/pingidentity/openicf/vex.json",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2024-31033"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/jjwt"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2024-31033 is a false positive because the GCP and AdobeCM 1.5.20.32 connectors use jjwt 0.13.0, which is not vulnerable.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-47855"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/json-lib"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2024-47855 is a false positive for Scripted REST Connector 1.5.20.32 because it uses json-lib:2.4-jenkins-15, whereas the issue was fixed in json-lib:2.4-jenkins-8.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-48924"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/commons-lang3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2025-48924 is a false positive because IDM and the ICF connectors use commons-lang 3.18.0.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-55163"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2025-55163, IDM 7.5.2 ships ICF connectors 1.5.20.32, which use Netty 4.1.125.Final.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-58057"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2025-58057, IDM 7.5.2 ships ICF connectors 1.5.20.32, which use Netty 4.1.125.Final.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102495"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/xmlschema-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-102495 and CVE-2026-102496, the workday-connector performs no WSDL parsing because ServiceClass builds the schema programmatically from Java annotations. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102496"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/xmlschema-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-102495 and CVE-2026-102496, the workday-connector performs no WSDL parsing because ServiceClass builds the schema programmatically from Java annotations. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102554"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/guava"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-102554, the affected connectors never use ObjectInputStream. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-104721"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/ch.qos.logback/logback-classic"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-104721, RCS never uses MDC. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-106554"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/jackson-dataformat-cbor"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-106554, the aws-connector uses no CBOR functionality. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107937"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 2.1 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-108039"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-108039 is exploitable only through Workday server responses or a man-in-the-middle attack against the workday-connector, with a score of 2.1 (CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N). Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109618"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-109618 and CVE-2026-109619, PingIDM, ICF, and their respective Docker images neither use nor bundle PHP.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-109619"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/php"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-109618 and CVE-2026-109619, PingIDM, ICF, and their respective Docker images neither use nor bundle PHP.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110257"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110258"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110260"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110261"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110263"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110591"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/asm-analysis"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, rest-connector, and workday-connector do not process attacker-controlled .class files for CVE-2026-110257, CVE-2026-110258, CVE-2026-110259, CVE-2026-110260, CVE-2026-110261, CVE-2026-110263, or CVE-2026-110591. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110879"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-110879, IDM, RCS, and the associated connectors never use PolymorphicTypeValidator. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-113602"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/net.minidev/json-smart"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-113602, the rest-connector does not use JSONValue.parseStrict or isValidJsonStrict. Fixed in 1.5.20.39, 1.5.20.40.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-114820"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/emudhra-emsign-root-certificates"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.6 - CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-115690"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/wss4j-ws-security-stax"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The workday-connector uses the affected component only as a client, not as a server. Fixed in 1.5.20.40.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118581"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bson"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "In the mongodb-connector, attackers cannot control the document length field in raw bytes. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119078"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/commons-codec"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The identified connectors and their dependencies never call Blake3.doFinalize(), so the vulnerable path is not reached. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12185"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12802"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The successfactors-connector and workday-connector perform no CMS verification or decryption. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12803"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12816"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12860"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-129482"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/okhttp"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The duo-connector and msgraphapi-connector never use CertificatePinner. Fixed in 1.5.20.40.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-129931"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/mongodb-driver-sync"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For the mongodb-connector, exploitation and log reading require admin access. Fixed in 1.5.20.40.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-129932"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/mongodb-driver-sync"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The mongodb-connector is exploitable if an admin configures a mongodb+srv:// connection URI (6.0; CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N). Fixed in 1.5.20.40.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-129933"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/mongodb-driver-sync"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Controlling the credentials used by the mongodb-connector requires admin access. Fixed in 1.5.20.40.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-13506"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-13586"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-14682"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-15055"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-17508"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The successfactors-connector and workday-connector perform no BCFKS, bcrypt, or OpenSSH key file parsing. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18036"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, successfactors-connector, and workday-connector do not use NTRU or KEM. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18040"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM, successfactors-connector, and workday-connector do not use HQC or KEM. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18710"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/mongodb-driver-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 1.8 - CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N. Fixed in 1.5.20.36, 1.5.20.37, 1.5.20.38.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19032"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-19032, adobe-connector, adobecm-connector, aic-connector, aws-connector, box-connector, cerner-connector, docusign-connector, hubspot-connector, marketo-connector, msgraphapi-connector, oracleebs-connector, pingone-connector, racf-connector, saascommon, salesforce-connector, saphana-connector, scim-connector, scriptedrest-connector, and successfactors-connector neither deserialize JSON objects with a property of type java.nio.file.Path nor load additional FileSystemProvider classes. The salesforce-connector is not exploitable, with embedded jackson-databind/core 2.21.2 having no java.nio.file.Path bind targets and deserializing into Map<String,Object>, List<Map>, SalesforceResource (String and Map fields), SObjectDescribe, or OAuthResponse (String/int); because input comes from Salesforce API responses, an attacker would need control of the SaaS endpoint rather than merely IDM's HTTP interface. Fixed in 1.5.20.37, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19880"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/ch.qos.logback/logback-classic"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "SiftingAppender is never used. Fixed in 1.5.20.36, 1.5.20.37, 1.5.20.38.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-25645"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/requests"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The googlevertexai-connector never calls extract_zipped_paths(). Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33870"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM does not use Netty, but some ICF connectors and the connector server do. Fixed in 1.5.20.34, 1.5.20.35, 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41293"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/coyote"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-41293, CVE-2026-43512, and CVE-2026-43515 affect Tomcat server components (catalina and coyote), not the Tomcat libraries used by the databasetable connector (JDBC and JULI).",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41715"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/reactor-netty-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The msgraphapi-connector embeds a vulnerable Netty version transitively through azure-identity, but these vulnerabilities are unreachable because com.microsoft.graph.requests.GraphServiceClient is configured to use OkHttp3 as the native HTTP transport. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42579"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-42579 is unreachable and assessed as a false positive in the msgraphapi connector and msgraphapi-connector, which embed Netty transitively through azure-identity, because com.microsoft.graph.requests.GraphServiceClient uses OkHttp3 as the native HTTP transport; separately, some unnamed ICF connectors and the RCS connector server use Netty, while ICF using Netty 4.1.133 does not ship the affected JAR in images. Fixed in 1.5.20.35, 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42581"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The msgraphapi and msgraphapi-connector embed a vulnerable Netty version transitively through azure-identity, but CVE-2026-42581 is unreachable because com.microsoft.graph.requests.GraphServiceClient is configured to use OkHttp3 as the native HTTP transport. Fixed in 1.5.20.35.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42583"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM does not use Netty, but some ICF connectors and the connector server do. Fixed in 1.5.20.35, 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42584"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The msgraphapi and msgraphapi-connector embed a vulnerable Netty version transitively through azure-identity, but CVE-2026-42584 is unreachable because com.microsoft.graph.requests.GraphServiceClient is configured to use OkHttp3 as the native HTTP transport. Fixed in 1.5.20.35.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42587"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "IDM does not use Netty, but some ICF connectors and the connector server do. Fixed in 1.5.20.35, 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-43512"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/catalina"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-41293, CVE-2026-43512, and CVE-2026-43515 affect Tomcat server components (catalina and coyote), not the Tomcat libraries used by the databasetable connector (JDBC and JULI).",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-43515"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/catalina"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-41293, CVE-2026-43512, and CVE-2026-43515 affect Tomcat server components (catalina and coyote), not the Tomcat libraries used by the databasetable connector (JDBC and JULI).",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44249"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The vulnerable SniHandler and IpSubnetFilterRule classes are not used in any IDM or ICF code. Fixed in 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44431"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/urllib3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The googlevertexai-connector does not use ProxyManager. Fixed in 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44432"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/urllib3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The googlevertexai-connector does not declare the brotli package. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-44930"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "ICF with CXF 4.2.3 does not ship the XKMS module. Fixed in 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45416"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The vulnerable SniHandler and IpSubnetFilterRule classes are not used in any IDM or ICF code. Fixed in 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45536"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The msgraphapi-connector embeds a vulnerable Netty version transitively through azure-identity, but these vulnerabilities are unreachable because com.microsoft.graph.requests.GraphServiceClient is configured to use OkHttp3 as the native HTTP transport. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45673"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The msgraphapi-connector embeds a vulnerable Netty version transitively through azure-identity, but these vulnerabilities are unreachable because com.microsoft.graph.requests.GraphServiceClient is configured to use OkHttp3 as the native HTTP transport. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45674"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-45674 is assessed as unreachable and a false positive in the msgraphapi-connector, which embeds Netty transitively through azure-identity, because com.microsoft.graph.requests.GraphServiceClient uses okhttp3 and overrides Netty's DNS resolver with Java's native InetAddress.getByName(); separately, some unnamed ICF connectors and the RCS connector server use Netty. Fixed in 1.5.20.36, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47244"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The awsiam-connector, msgraphapi-connector, and multicsvfilecloud-connector embed a vulnerable Netty version transitively, but CVE-2026-47244 is unreachable because they use Netty only as an HTTP client, never as an HTTP server. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47691"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-47691 is assessed as unreachable and a false positive in the msgraphapi-connector, which embeds Netty transitively through azure-identity, because com.microsoft.graph.requests.GraphServiceClient uses okhttp3 and overrides Netty's DNS resolver with Java's native InetAddress.getByName(); separately, some unnamed ICF connectors and the RCS connector server use Netty. Fixed in 1.5.20.36, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47845"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/reactor-netty-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-47845, the msgraphapi-connector uses only the HTTP client and never uses reactor-netty-http as an HTTP server. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47848"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/reactor-netty-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-47848, the msgraphapi-connector never uses WebSockets and never sets followRedirect. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47857"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/reactor-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The msgraphapi-connector never uses the vulnerable Flux.windowTimeout or Flux.bufferTimeout methods. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47863"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/reactor-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The msgraphapi-connector never uses the vulnerable Flux.windowTimeout or Flux.bufferTimeout methods. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-47874"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/reactor-netty-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For CVE-2026-47845 and CVE-2026-47874, the msgraphapi-connector uses only the HTTP client. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49272"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/oauthlib"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "This is a Mend false positive for the azureaifoundry-connector because the patched version 4.0.0 is already in use. Fixed in 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50010"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "RCS, awsiam-connector, msgraphapi-connector, and multicsvfilecloud-connector do not use the vulnerable SimpleTrustManagerFactory. Fixed in 1.5.20.36.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50020"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-50020 is potentially exploitable in connectors with modified CVSS vector CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N (no numeric score provided), while RCS exploitation under the same vector requires RCS to run in server mode behind a frontend component such as a load balancer or WAF. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-50645"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-50645 is not exploitable in the workday-connector because it uses CXF only as a JAX-WS SOAP client rather than a server, which never performs attachment deserialization. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54225"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 2.0 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54399"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/httpcore5"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For the successfactors-connector, httpcore5 is introduced transitively through opensaml-core-impl, but bytecode analysis shows that only org.opensaml.core.metrics.impl.HTTPReporter uses the vulnerable library, and the connector does not use that class. The workday-connector OSGi manifest contains no org.apache.hc.* entries. Fixed in 1.5.20.36, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54428"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/httpcore5-h2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For the successfactors-connector, httpcore5-h2 is introduced transitively through opensaml-core-impl, but bytecode analysis shows that only org.opensaml.core.metrics.impl.HTTPReporter uses the vulnerable library, and the connector does not use that class. The workday-connector OSGi manifest contains no org.apache.hc.* entries. Fixed in 1.5.20.36, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-55831"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-55833"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5588"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/U:Amber (no numeric score provided). Fixed in 1.5.20.35.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-56745"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-56745 is potentially exploitable in the awsiam-connector, msgraphapi-connector, multicsvfilecloud-connector, and RCS because they use Netty, with modified CVSS vector CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-56746"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-56819"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-56819 is not exploitable in the awsiam-connector, msgraphapi-connector, or multicsvfilecloud-connector because they use Netty only as a client; the RCS connector server also uses Netty. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-57819"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-rt-frontend-jaxrs"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-57819 is not exploitable in the workday-connector because it uses CXF only as a client and performs no form parameter processing. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58059"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58060"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58061"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58062"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-58063"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59171"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:npm/json"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59171 is reachable in the servicenow-connector and adobecm-connector and has a 6.0 score with vector CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N. Fixed in 1.5.20.39, 1.5.20.40.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59639"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The successfactors-connector and workday-connector perform no CMS verification or decryption. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59642"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "The successfactors-connector and workday-connector perform no CMS verification or decryption. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59645"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcutil-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59645 is not exploitable in the successfactors-connector or workday-connector because neither performs OER parsing. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59647"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59648"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59650"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59651"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59652"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59898"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59899"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59900"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http2"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-56819 and CVE-2026-59900 are not exploitable in the awsiam-connector, msgraphapi-connector, or multicsvfilecloud-connector because they use Netty only as a client. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59901"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59901 is not exploitable in RCS because it neither uses the vulnerable Bzip2Decoder class nor accepts bzip2 as a Content-Encoding. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59903"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-59903 is not exploitable in RCS or the awsiam-connector, msgraphapi-connector, and multicsvfilecloud-connector because none use CorsHandler or Vary headers. Fixed in 1.5.20.36, 1.5.20.37.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59921"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N (no numeric score provided). Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-62243"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-62243 is not exploitable in RCS or the awsiam-connector, msgraphapi-connector, and multicsvfilecloud-connector because netty-tcnative is not used and only the default X509ExtendedTrustManager is used. Fixed in 1.5.20.37.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-62380"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-62380 is not exploitable in the msgraphapi-connector because Socks4ClientEncoder and Socks5ClientEncoder are never instantiated and only HTTP proxies are supported. Fixed in 1.5.20.37.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-64607"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.apache.httpcomponents/httpclient"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "For the successfactors-connector, CVE-2026-64607 is potentially exploitable, with a modified CVSS score of 2.3 - CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N. The workday-connector OSGi manifest contains no org.apache.hc.* entries. Fixed in 1.5.20.36, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-64958"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 2.0 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-65432"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-rt-wsdl"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-65432 is not exploitable in the workday-connector because CXF is used only to parse static WSDL files with no imported documents. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-66142"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/neethi"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-66142, CVE-2026-66143, and CVE-2026-66144 are not exploitable in the workday-connector because neethi, originally a transitive Apache WSS4J dependency, is now an unused direct dependency resulting from a historical version override. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-66143"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/neethi"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-66142, CVE-2026-66143, and CVE-2026-66144 are not exploitable in the workday-connector because neethi, originally a transitive Apache WSS4J dependency, is now an unused direct dependency resulting from a historical version override. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-66144"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/neethi"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-66142, CVE-2026-66143, and CVE-2026-66144 are not exploitable in the workday-connector because neethi, originally a transitive Apache WSS4J dependency, is now an unused direct dependency resulting from a historical version override. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-68497"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-68497 is not exploitable in the salesforce-connector because its Jackson 2.21.2, embedded via OSGi Bundle-ClassPath, performs no Duration or XMLGregorianCalendar binds; deserialization uses untyped targets (Map<String,Object>, List<Map>, SalesforceResource with String and Map fields, SObjectDescribe, and OAuthResponse with String/int fields), and all reads are untyped Maps. Exploitation would also require control of the Salesforce SaaS endpoint supplying API responses, not merely IDM's HTTP interface. Fixed in 1.5.20.37, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71290"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.apache.httpcomponents/httpclient"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71290 is not exploitable in the successfactors-connector because the CVE affects only the asynchronous httpclient5 client, while the connector never uses httpclient5 directly or any of OpenSAML's HTTP functionality. Fixed in 1.5.20.36, 1.5.20.37, 1.5.20.38.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71888"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71888 and CVE-2026-71892 are not exploitable in the successfactors-connector or workday-connector because CMS is never used in ICF. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71889"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71889 is not exploitable in the successfactors-connector or workday-connector because PKIXCertPathReviewer is never used; the JDK's CertificateFactory is used instead. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71891"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71891 is not exploitable in IDM, the successfactors-connector, or the workday-connector because BLS is never used. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-71892"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/bcpkix-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-71888 and CVE-2026-71892 are not exploitable in the successfactors-connector or workday-connector because CMS is never used in ICF. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-75595"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-75595 is not exploitable in RCS or the awsiam-connector, msgraphapi-connector, and multicsvfilecloud-connector because, although they use Netty, none use the vulnerable SniHandler or SslClientHelloHandler classes. Fixed in 1.5.20.37, 1.5.20.38.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-75596"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-75595 and CVE-2026-75596 are not exploitable in RCS or the awsiam-connector, msgraphapi-connector, and multicsvfilecloud-connector because SniHandler and SslClientHelloHandler are not used. Fixed in 1.5.20.37.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-76183"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.apache.tomcat/tomcat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-76183 affects tomcat-websocket and CVE-2026-86248 affects tomcat-util, neither of which is used by IDM or ICF, so they are not exploitable there.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-77310"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-77310 is not exploitable in the salesforce-connector because its Jackson 2.21.2, embedded via OSGi Bundle-ClassPath, has no InetAddress bind targets and deserializes into untyped targets (Map<String,Object>, List<Map>, SalesforceResource with String and Map fields, SObjectDescribe, and OAuthResponse with String/int fields). Input consists of Salesforce API responses, so exploitation would require control of the SaaS endpoint rather than only IDM's HTTP interface. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78384"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 2.1 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-83557"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-83557 is not exploitable in scriptedrest because no @JsonTypeInfo-annotated classes or properties are declared, and it is also not exploitable in the Salesforce connector. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-85473"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/java-jwt"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-85473 is not exploitable in the epic-connector or gcp-connector because the library is used only to generate and sign tokens, not parse them. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-86248"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.apache.tomcat/tomcat"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-76183 affects tomcat-websocket and CVE-2026-86248 affects tomcat-util, neither of which is used by IDM or ICF, so they are not exploitable there.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-8763"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "Potentially exploitable, with a modified CVSS score of 7.2 - CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N. Fixed in 1.5.20.36.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-87830"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/wss4j-ws-security-policy-stax"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-87830 is not exploitable in the workday-connector because exploitation requires the StAX WS-SecurityPolicy validator to enforce inbound policy on received messages, which the connector never does. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-88033"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/mongodb-driver-sync"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-88033 is not exploitable in the mongodb-connector because it does not use the GridFS API. Fixed in 1.5.20.37, 1.5.20.38.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-88920"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/wss4j-ws-security-dom"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-88920, CVE-2026-89238, and CVE-2026-92899 are not exploitable in the workday-connector because they concern inbound-processing flaws, while Workday is a pure SOAP client and the connector never decrypts or verifies inbound WS-Security. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89044"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-codec-http"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-89044 is not exploitable in the awsiam-connector, msgraphapi-connector, or multicsvfilecloud-connector because they use Netty as an HTTP client, and RCS is not exposed to untrusted clients. Fixed in 1.5.20.37, 1.5.20.38.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89238"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/wss4j-ws-security-dom"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-88920, CVE-2026-89238, and CVE-2026-92899 are not exploitable in the workday-connector because they concern inbound-processing flaws, while Workday is a pure SOAP client and the connector never decrypts or verifies inbound WS-Security. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89407"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-89407 is not exploitable in RCS or the affected connectors because every request body is deserialized untyped via readValueAs(Object.class). For the salesforce-connector specifically, its Jackson 2.21.2 is embedded via OSGi Bundle-ClassPath and has no typed numeric binds from parsed JSON; deserialization targets are untyped (Map<String,Object>, List<Map>, SalesforceResource with String and Map fields, SObjectDescribe, and OAuthResponse with String/int fields), the only double is an admin-set configuration value that is not Jackson-bound, and input comes from Salesforce API responses, so exploitation would require control of the SaaS endpoint rather than just IDM's HTTP interface. Fixed in 1.5.20.37, 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89425"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-89425 is not exploitable in RCS or the affected connectors because neither UTF8DataInputJsonParser nor createParser() is used. Fixed in 1.5.20.37, 1.5.20.38.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91776"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-91776 is not exploitable in the salesforce-connector because a class-byte scan found no @JsonTypeInfo in the connector or saascommon; its Jackson 2.21.2, embedded via OSGi Bundle-ClassPath, deserializes into untyped targets (Map<String,Object>, List<Map>, SalesforceResource with String and Map fields, SObjectDescribe, and OAuthResponse with String/int fields). Exploitation would require control of the Salesforce SaaS endpoint supplying API responses, not merely IDM's HTTP interface. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-91777"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-91777 is not exploitable in the salesforce-connector because @JsonIdentityInfo and @JsonIdentityReference are not used anywhere; its Jackson 2.21.2, embedded via OSGi Bundle-ClassPath, deserializes into untyped targets (Map<String,Object>, List<Map>, SalesforceResource with String and Map fields, SObjectDescribe, and OAuthResponse with String/int fields). Exploitation would require control of the Salesforce SaaS endpoint supplying API responses, not merely IDM's HTTP interface. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-92877"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/jaxb-core"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-92877 is not exploitable in the epic-connector or workday-connector because JAXB is never used for XML deserialization; only SAAJ is used. Fixed in 1.5.20.40.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-92899"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/wss4j-ws-security-dom"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-88920, CVE-2026-89238, and CVE-2026-92899 are not exploitable in the workday-connector because they concern inbound-processing flaws, while Workday is a pure SOAP client and the connector never decrypts or verifies inbound WS-Security. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97687"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/urllib3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-97687 is not exploitable in the googlevertexai-connector because no proxy configuration is used. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97688"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/urllib3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-97688 is not exploitable in the googlevertexai-connector because it performs no streaming reads with amt. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97689"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/urllib3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-97689 has no relative impact on the googlevertexai-connector because it is exploitable only from the Google API server or through a TLS MITM. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97791"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:generic/cxf-rt-ws-security"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-97791 is not exploitable in the workday-connector because only the client is used. Fixed in 1.5.20.39.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97873"
+      },
+      "products": [
+        {
+          "@id": "pkg:generic/pingidentity/openicf",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/org.bouncycastle/bcprov-jdk18on"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "CVE-2026-97873 is a false positive in the successfactors-connector and workday-connector because the BC libraries are not actually used, neither PBES1 (PKCS#5 scheme 1) nor PKCS#12 PBE families are used, and fixed version 1.86 is already in use. Fixed in 1.5.20.38, 1.5.20.39.",
+      "justification": "component_not_present",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}

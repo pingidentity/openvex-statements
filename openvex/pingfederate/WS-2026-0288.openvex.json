@@ -1,0 +1,28 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0288",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "WS-2026-0288"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pingfederate?repository_url=index.docker.io%2Fpingidentity%2Fpingfederate",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingFederate is not affected by WS-2026-0288 in any practically exploitable way. The flaw is DNS cache poisoning in Netty's DnsNameResolver, which validates UDP responses only by nameserver address, source port, and a 16-bit transaction ID. Exploitation requires an off-path attacker positioned to race lookups of the target resolver; in PF the netty-resolver-dns instance serves lettuce's lookups of the operator-configured Redis hostname via internal corporate DNS, so a successful attack presumes the attacker is already positioned on the cluster-internal network segment. Upstream also ships the fix's countermeasures (0x20 case randomization, RFC 7873 DNS cookies) disabled by default, so the patch does not change PF's posture. No customer action is required.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/pkg/cpe/ping_identity/pingoneldapgateway/vex.json",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -41,7 +41,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -60,7 +60,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -79,7 +79,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -98,7 +98,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -117,7 +117,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -136,7 +136,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -155,7 +155,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -174,7 +174,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -193,7 +193,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -212,7 +212,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -231,7 +231,7 @@
       "status": "not_affected",
       "status_notes": "libcurl 8.5.0-r0 is installed in the Alpine base image, but libcurl.so is never loaded by the LDAP Gateway, and there are no product scripts/configs or Java subprocess calls that use it, so libcurl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -250,7 +250,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -269,7 +269,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -288,7 +288,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -307,7 +307,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -326,7 +326,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -345,7 +345,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -364,7 +364,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -383,7 +383,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -402,7 +402,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -421,7 +421,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -440,7 +440,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -459,7 +459,7 @@
       "status": "not_affected",
       "status_notes": "curl 8.5.0-r0 is present as a CLI tool in the base OS, but LDAP Gateway does not invoke curl anywhere in its code or configs, so curl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -478,7 +478,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -497,7 +497,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -516,7 +516,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -535,7 +535,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -554,7 +554,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -573,7 +573,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -592,7 +592,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -611,7 +611,7 @@
       "status": "not_affected",
       "status_notes": "libssl1.1 1.1.1w-r1 is present in the OS but unused by LDAP Gateway at runtime, so this CVE is not exercised by the product.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -630,7 +630,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -649,7 +649,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -668,7 +668,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -687,7 +687,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -706,7 +706,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -725,7 +725,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -744,7 +744,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -763,7 +763,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -782,7 +782,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -801,7 +801,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -820,7 +820,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -839,7 +839,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -858,7 +858,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -877,7 +877,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -896,7 +896,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -915,7 +915,7 @@
       "status": "not_affected",
       "status_notes": "libcrypto1.1 1.1.1w-r1 is installed in the base image, but libcrypto.so.1.1 is not loaded into the gateway JVM and is not referenced by gateway code or configs, so libcrypto1.1 is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -934,7 +934,7 @@
       "status": "not_affected",
       "status_notes": "nghttp2-libs 1.47.0-r2 is present in the base image as an HTTP/2 library, but libnghttp2.so does not appear in the LDAP Gateway JVM\u2019s memory map, and nothing in the product references it, so nghttp2-libs is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -953,7 +953,7 @@
       "status": "not_affected",
       "status_notes": "jq 1.6-r1 is installed in the base image as a CLI JSON tool, but there are no references to jq in gateway code or product directories, so jq is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -972,7 +972,7 @@
       "status": "not_affected",
       "status_notes": "jq 1.6-r1 is installed in the base image as a CLI JSON tool, but there are no references to jq in gateway code or product directories, so jq is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -991,7 +991,7 @@
       "status": "not_affected",
       "status_notes": "jq 1.6-r1 is installed in the base image as a CLI JSON tool, but there are no references to jq in gateway code or product directories, so jq is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1010,7 +1010,7 @@
       "status": "not_affected",
       "status_notes": "jq 1.6-r1 is installed in the base image as a CLI JSON tool, but there are no references to jq in gateway code or product directories, so jq is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1029,7 +1029,7 @@
       "status": "not_affected",
       "status_notes": "perl 5.34.2-r0 is installed in the base image and used by generic system scripts (such as OpenSSL\u2019s tsget utilities), but LDAP Gateway does not call perl from its code or configs, so perl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1048,7 +1048,7 @@
       "status": "not_affected",
       "status_notes": "logback-core is present and used only for console logging in LDAP Gateway 4.1.0; Janino is not on the classpath and logback conditional configuration (<if condition=\"...\">) is not used, so the conditions required for this CVE are not met and it is not believed to be exploitable in this product.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1067,7 +1067,7 @@
       "status": "not_affected",
       "status_notes": "commons-lang3 is present and used by LDAP Gateway 4.1.0, but the vulnerable ClassUtils.getClass(...) API is not referenced in gateway code; we treat this as a library-level CVE with no identified direct usage in the product and will remediate by upgrading to the fixed version.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1086,7 +1086,7 @@
       "status": "not_affected",
       "status_notes": "spring-webmvc is present on the classpath for LDAP Gateway 4.1.0, but the gateway does not define any Spring MVC controllers or reference org.springframework.web.* in its own classes, so the module is effectively unused by product code and the CVE is scoped to an unused framework component.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1105,7 +1105,7 @@
       "status": "not_affected",
       "status_notes": "spring-core 6.2.8 is a core Spring framework dependency used throughout LDAP Gateway 4.1.0 (bean/context wiring in multiple com.pingidentity.lightning.ldapaccess.* classes), so this CVE is treated as a true-positive framework vulnerability and will be remediated by upgrading Spring Core to the fixed version in the next release.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1124,7 +1124,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1143,7 +1143,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1162,7 +1162,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1181,7 +1181,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1200,7 +1200,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1219,7 +1219,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1238,7 +1238,7 @@
       "status": "not_affected",
       "status_notes": "The openssl package is present in the base image and used only for generic tooling; LDAP Gateway does not invoke the openssl CLI or rely on its binaries directly, so openssl is not used by the product at runtime.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -1257,7 +1257,7 @@
       "status": "not_affected",
       "status_notes": "Vulnerable qsort code is present in musl. On 64-bit aarch64 systems, triggering the bug requires arrays exceeding ~34 trillion elements (the 64th Leonardo number), which we do not believe is achievable in typical LDAP Gateway container deployments. Based on this, we do not consider LDAP Gateway deployments to be practically exploitable by this issue.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

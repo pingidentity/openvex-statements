@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/vex/summaries/GHSA-R7WM-3CXJ-WFF9",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "Some versions of PingFederate ship with a vulnerable jackson-core, but the bug only exists on Jackson's non-blocking/async parser path, and an exhaustive search (source, compiled bytecode, and a full-jar dependency scan) found no caller of that API anywhere in PingFederate's own code or its dependency graph. No functional risk today.",
       "justification": "inline_mitigations_already_exist",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }

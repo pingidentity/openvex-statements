@@ -1,0 +1,28 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://vex.ping-eng.com/vex/summaries/WS-2026-0282",
+  "author": "Platform Security <security@pingidentity.com>",
+  "version": 1,
+  "timestamp": "2026-12-09T16:29:06Z",
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "WS-2026-0282"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pingfederate?repository_url=index.docker.io%2Fpingidentity%2Fpingfederate",
+          "subcomponents": [
+            {
+              "@id": "pkg:maven/io.netty/netty-all"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "status_notes": "PingFederate is not affected by WS-2026-0282. The flaw is in Netty's DelimiterBasedFrameDecoder, which with a non-line delimiter rescans the entire accumulated buffer on every decode call, letting an attacker sending delimiter-free bytes force quadratic CPU work up to maxFrameLength and pin an event-loop thread. PingFederate uses no DelimiterBasedFrameDecoder or any Netty framing codec on any endpoint - its request processing is servlet-container based, and the only Netty channels in PF face operator-configured Redis/AWS endpoints. No customer action is required.",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "timestamp": "2026-12-09T16:29:06Z"
+    }
+  ]
+}

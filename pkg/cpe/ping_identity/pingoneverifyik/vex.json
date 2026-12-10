@@ -3,7 +3,7 @@
   "@id": "https://vex.ping-eng.com/pkg/cpe/ping_identity/pingoneverifyik/vex.json",
   "author": "Platform Security <security@pingidentity.com>",
   "version": 1,
-  "timestamp": "2026-11-06T16:13:49Z",
+  "timestamp": "2026-12-09T16:29:06Z",
   "statements": [
     {
       "vulnerability": {
@@ -22,7 +22,7 @@
       "status": "not_affected",
       "status_notes": "Please upgrade to latest version of verify-adapter. The lastest version has been updated to include lastest non-vulnerable version of jackson-databind.",
       "justification": "vulnerable_code_not_in_execute_path",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     },
     {
       "vulnerability": {
@@ -41,7 +41,7 @@
       "status": "not_affected",
       "status_notes": "FALSE POSITIVE. PingFederate and it's integration kits do not serialize or deserialize JsonNode objects using ObjectOutputStream and ObjectInputStream anywhere. Therefore, this is a false positive and this vulnerability does not affect the product.",
       "justification": "component_not_present",
-      "timestamp": "2026-11-06T16:13:49Z"
+      "timestamp": "2026-12-09T16:29:06Z"
     }
   ]
 }
